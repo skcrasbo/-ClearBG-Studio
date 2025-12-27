@@ -1,5 +1,6 @@
 
 import React, { useState, useCallback } from 'react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import Header from './components/Header';
 import ImageUploader from './components/ImageUploader';
 import LoadingOverlay from './components/LoadingOverlay';
@@ -232,6 +233,8 @@ const App: React.FC = () => {
           </div>
         </div>
       </footer>
+
+      <SpeedInsights />
     </div>
   );
 };
